@@ -4,7 +4,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.thesamiazzo.quran",
-      "sha256_cert_fingerprints": []
+      "sha256_cert_fingerprints": ["9B:97:E9:7D:36:E2:C2:5D:84:09:D3:BF:81:33:B9:37:90:7D:2E:D7:B9:1E:7A:31:25:2E:06:DC:A4:CF:68:01"]
     }
   }
 ]
