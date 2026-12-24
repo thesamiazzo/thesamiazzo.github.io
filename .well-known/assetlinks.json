@@ -3,8 +3,8 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "io.github.thesamiazzo.quran",
-      "sha256_cert_fingerprints": ["9B:97:E9:7D:36:E2:C2:5D:84:09:D3:BF:81:33:B9:37:90:7D:2E:D7:B9:1E:7A:31:25:2E:06:DC:A4:CF:68:01"]
+      "package_name": "net.almushaf.quran",
+      "sha256_cert_fingerprints": ["7A:0E:52:98:40:71:D1:ED:BF:E2:E9:26:03:3E:DB:B4:A2:44:83:B4:25:E7:EE:B3:4E:93:49:D5:7A:48:4B:D5"]
     }
   }
 ]
